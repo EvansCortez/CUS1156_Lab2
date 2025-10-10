@@ -1,3 +1,10 @@
+/* Project: Lab 2: Git
+* Class: UniqueWords.java
+* Author: Evans Cortez
+* Date: October 10, 2025
+* This program helps to find the unique words in a list of words.
+* You must use the complete UniqueWord count in order to see if there any unique words.
+*/
 import java.util.ArrayList;
 
 public class UniqueWords
@@ -11,9 +18,14 @@ public class UniqueWords
    {
 	  int count = 0;
 	  
+	  // --
+	  // Loop through each element in the list and having the unique check.
       for (int i = 0; i < list.size(); i++)
       {		
          boolean isUnique = true;
+
+         // --
+		  // Check if this element appears earlier in the list
           for (int j = 0; j < list.size(); j++)
 		 {
 			if (list.get(i).equals(list.get(j))) 
@@ -44,3 +56,4 @@ public class UniqueWords
       System.out.println(words + " has " + unique + " unique words");
    }
 }
+
