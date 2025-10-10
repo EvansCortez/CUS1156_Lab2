@@ -5,6 +5,7 @@
 * This program helps to find the unique words in a list of words.
 * You must use the complete UniqueWord count in order to see if there any unique words.
 */
+package CUS1156_Lab2;
 import java.util.ArrayList;
 
 public class UniqueWords
@@ -56,4 +57,5 @@ public class UniqueWords
       System.out.println(words + " has " + unique + " unique words");
    }
 }
+
 
